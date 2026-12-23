@@ -27,38 +27,44 @@ label food_choice:
     a "hmm...idk where to go; sushi, boba or taiyaki?"
     menu:
         "Sushi":
-            scene sushi
-            show cat neutral at center
-            a "here we are!!"
+            jump sushi_scene
 
         "Boba":
-            scene boba
-            show cat neutral at center
-            a "here we are!!"
+            jump boba_scene
 
         "Taiyaki":
-            scene taiyaki
-            show cat neutral at center
-            a "here we are!!"
+            jump taiyaki_scene
 
         "What's the difference?":
             show cat neutral at center
             a "Sushi is rice and fish wrapped in seaweed (its a savory roll). Boba's a sweet drink with chewy tapioca balls. Taiyaki is a fish-shaped cake (a waffle outside, cake inside) filled with sweet fillings!"
             a "So...what will it be?"
+            
 label food_choice_again:
     menu:
         "Sushi":
-            scene sushi
-            show cat neutral at center
-            a "here we are!!"
+            jump sushi_scene
 
         "Boba":
-            scene boba
-            show cat neutral at center
-            a "here we are!!"
+            jump boba_scene
 
         "Taiyaki":
-            scene taiyaki
-            show cat neutral at center
-            a "here we are!!"
-    
+            jump taiyaki_scene
+
+label sushi_scene:
+    scene sushi shop
+    show cat happy at center
+    a "here we are!!"
+    return
+
+label boba_scene:
+    scene boba shop
+    show cat happy at center
+    a "here we are!!"
+    return
+
+label taiyaki_scene:
+    scene taiyaki shop
+    show cat happy at center
+    a "here we are!!"
+    return
