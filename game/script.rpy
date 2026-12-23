@@ -55,6 +55,69 @@ label sushi_scene:
     scene sushi shop
     show cat happy at center
     a "here we are!!"
+    a "oooo sushi!! it looks so aesthetic"
+    show cat panicked at center
+    a "wait...AM I ALLERGIC TO FISH?!"
+        menu:
+            "Yes":
+                show cat sad at center
+                a "I'm starving..."
+                a "I'm surrounded by food I can never eat..."
+                show cat angry at center
+                a "I knew you were fishy from the beginning..."
+                scene gameover
+            "No":
+                show cat happy at center
+                a "phew! that's a relief. I knew I could count on you!"
+
+    a "Now...I have no idea what to order!"
+    menu:
+        "Sashimi":
+            a "ooo it looks so simple yet elegant!"
+            show cat sashimi at center
+            a "..."
+            show cat sad at center
+            a "but...it's chewy, not crunchy. there's also zero sugar in this..."
+            a "it's good, but not what I was looking for..."
+            show cat panicked at center
+            a "wait...is it kinda hot in here?"
+            a "I feel really itchy..."
+            show cat allergic1 at center
+            a "I think...I was...alergic to fish..."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
+            
+            
+            "Nigiri":
+                a "look at the contrast with the white rice and fish -- it's gorgeous!"
+                show cat nigiri at center
+                a "..."
+                show cat sad at center
+                a "it's delicious but...it's chewy and crumbles in my mouth -- def not crunchy. It's not sweet at all..."
+                a "it's good, but not what I was looking for..."
+                show cat panicked at center
+                a "wait...is it kinda hot in here?"
+                a "I feel really itchy..."
+                show cat allergic1 at center
+                a "I think...I was...alergic to fish..."
+                scene gameover
+            "Maki":
+                a "look at the contrast with the white rice and fish -- it's gorgeous!"
+                show cat maki at center
+                a "..."
+                show cat sad at center
+                a "it's sooo yummy but doesn't satisfy my cravings at all. seaweed, rice, and fish are not sweet together."
+                a "it's good, but not craving-satisfying"
+                show cat panicked at center
+                a "wait...is it kinda hot in here?"
+                a "I feel really itchy..."
+                show cat allergic1 at center
+                a "I think...I was...alergic to fish..."
+                scene gameover
     return
 
 label boba_scene:
