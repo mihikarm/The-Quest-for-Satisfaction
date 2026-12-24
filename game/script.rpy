@@ -58,17 +58,22 @@ label sushi_scene:
     a "oooo sushi!! it looks so aesthetic"
     show cat panicked at center
     a "wait...AM I ALLERGIC TO FISH?!"
-        menu:
-            "Yes":
-                show cat sad at center
-                a "I'm starving..."
-                a "I'm surrounded by food I can never eat..."
-                show cat angry at center
-                a "I knew you were fishy from the beginning..."
-                scene gameover
-            "No":
-                show cat happy at center
-                a "phew! that's a relief. I knew I could count on you!"
+    menu:
+        "Yes":
+            show cat sad at center
+            a "I'm starving..."
+            a "I'm surrounded by food I can never eat..."
+            show cat angry at center
+            a "I knew you were fishy from the beginning..."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
+        "No":
+            show cat happy at center
+            a "phew! that's a relief. I knew I could count on you!"
 
     a "Now...I have no idea what to order!"
     menu:
@@ -92,42 +97,120 @@ label sushi_scene:
                     return
             
             
-            "Nigiri":
-                a "look at the contrast with the white rice and fish -- it's gorgeous!"
-                show cat nigiri at center
-                a "..."
-                show cat sad at center
-                a "it's delicious but...it's chewy and crumbles in my mouth -- def not crunchy. It's not sweet at all..."
-                a "it's good, but not what I was looking for..."
-                show cat panicked at center
-                a "wait...is it kinda hot in here?"
-                a "I feel really itchy..."
-                show cat allergic1 at center
-                a "I think...I was...alergic to fish..."
-                scene gameover
-            "Maki":
-                a "look at the contrast with the white rice and fish -- it's gorgeous!"
-                show cat maki at center
-                a "..."
-                show cat sad at center
-                a "it's sooo yummy but doesn't satisfy my cravings at all. seaweed, rice, and fish are not sweet together."
-                a "it's good, but not craving-satisfying"
-                show cat panicked at center
-                a "wait...is it kinda hot in here?"
-                a "I feel really itchy..."
-                show cat allergic1 at center
-                a "I think...I was...alergic to fish..."
-                scene gameover
+        "Nigiri":
+            a "look at the contrast with the white rice and fish -- it's gorgeous!"
+            show cat nigiri at center
+            a "..."
+            show cat sad at center
+            a "it's delicious but...it's chewy and crumbles in my mouth -- def not crunchy. It's not sweet at all..."
+            a "it's good, but not what I was looking for..."
+            show cat panicked at center
+            a "wait...is it kinda hot in here?"
+            a "I feel really itchy..."
+            show cat allergic1 at center
+            a "I think...I was...alergic to fish..."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
+        "Maki":
+            a "look at the contrast with the white rice and fish -- it's gorgeous!"
+            show cat maki at center
+            a "..."
+            show cat sad at center
+            a "it's sooo yummy but doesn't satisfy my cravings at all. seaweed, rice, and fish are not sweet together."
+            a "it's good, but not craving-satisfying"
+            show cat panicked at center
+            a "wait...is it kinda hot in here?"
+            a "I feel really itchy..."
+            show cat allergic1 at center
+            a "I think...I was...alergic to fish..."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
     return
 
 label boba_scene:
-    scene boba shop
+    scene boba shop:
+        size (1920, 1080)
+
     show cat happy at center
     a "here we are!!"
+    a "the coolest thing about boba is that it functions as a drink AND snack!!"
+    a "there are soooo many flavors too..."
+    a "AHHHH I CAN'T PICK"
+    a "will you help me pick one?"
+    menu:
+        "No":
+            show cat sad at center
+            a "okay fine I guess I'll just pick one myself"
+            $ chosen_boba = renpy.random.choice(["brown_sugar", "taro", "rose_litchi"])
+            jump expression chosen_boba
+
+        "Yes":
+            a "yayayay -- thank you!!"
+            menu:
+                "Brown Sugar Boba":
+                    jump brown_sugar
+                "Taro Boba":
+                    jump taro
+                "Rose and Litchi Boba":
+                    jump rose_litchi
     return
 
 label taiyaki_scene:
     scene taiyaki shop
     show cat happy at center
     a "here we are!!"
+    return
+
+label brown_sugar:
+    scene boba shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "oookay my order's coming soon!!"
+    a "GAH I CAN'T WAIT TO TRY IT..."
+    show cat panicked at center
+    a "What if I don't like it...?"
+    a "are you sure I'll like it?"
+    menu:
+        "Yes, quit worrying":
+            show cat happy at center
+            a "Good point!! I'm sure you have great taste"
+        "I dunno, it's your tastebuds":
+            show cat neutral at center
+            a "I guess, yeah."
+            a "I just get really nervous when trying new stuff at new places"
+        "Nope, not anymore":
+            show cat angry at center
+            a "GEE THANKS"
+            a "You know what? I'm not EVEN GONNA TRY IT."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
+    show cat happy at center
+    a "YAY ITS HERE"
+    show cat bs at center
+    a "..."
+    a "sweet, chewy and a satisfying aftertaste. I suppose the tea taste caught me off guard..."
+    a "I mean its sweet, yeah"
+    show cat sad at center
+    a "but it's not crunchy at all..."
+    a "I suppose this will do for now..."
+    scene gameover
+    menu:
+        "Retry?":
+            jump start
+        "Quit":
+            return
+
+
     return
