@@ -198,8 +198,9 @@ label brown_sugar:
                     return
     show cat happy at center
     a "YAY ITS HERE"
-    show cat bs at center
+    show cat bss at center
     a "..."
+    show cat thinking at center
     a "sweet, chewy and a satisfying aftertaste. I suppose the tea taste caught me off guard..."
     a "I mean its sweet, yeah"
     show cat sad at center
