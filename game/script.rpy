@@ -149,7 +149,7 @@ label boba_scene:
         "No":
             show cat sad at center
             a "okay fine I guess I'll just pick one myself"
-            $ chosen_boba = renpy.random.choice(["brown_sugar", "taro", "rose_litchi"])
+            $ chosen_boba = renpy.random.choice(["brown_sugar", "taro", "rose_lychee"])
             jump expression chosen_boba
 
         "Yes":
@@ -159,8 +159,8 @@ label boba_scene:
                     jump brown_sugar
                 "Taro Boba":
                     jump taro
-                "Rose and Litchi Boba":
-                    jump rose_litchi
+                "Rose and Lychee Boba":
+                    jump rose_lychee
     return
 
 label taiyaki_scene:
@@ -206,6 +206,103 @@ label brown_sugar:
     show cat sad at center
     a "but it's not crunchy at all..."
     a "I suppose this will do for now..."
+    scene gameover
+    menu:
+        "Retry?":
+            jump start
+        "Quit":
+            return
+
+
+label taro:
+    scene boba shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "omgggg my order's about to come..."
+    a "I CAN'T STAND WAITING"
+    show cat panicked at center
+    a "But..."
+    a "what if I don't like it...?"
+    a "are you sure I'll like it?"
+    menu:
+        "Yes, quit worrying":
+            show cat happy at center
+            a "hopefully...you look like someone with taste"
+        "I dunno, it's your tastebuds":
+            show cat neutral at center
+            a "yeah..."
+            a "the purple is REALLY throwing me off"
+        "Nope, you're too weak to understand peak":
+            show cat angry at center
+            a "$%&*#@!"
+            a "I REFUSE TO TRY IT."
+            a "I knew you were ridden with fleas"
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like the meanie you are?":
+                    return
+    show cat happy at center
+    a "AHHHHH ITS HERE"
+    show cat taro at center
+    a "..."
+    show cat thinking at center
+    a "sweet, earhty, chewy and not too strong. I might actually enjoy this..."
+    a "I suppose this matches my cravings for sugar"
+    show cat sad at center
+    a "but it's not crunchy at all..."
+    a "my cravings say mediocre at best"
+    scene gameover
+    menu:
+        "Retry?":
+            jump start
+        "Quit":
+            return
+
+label rose_lychee:
+    scene boba shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "wowowowowowow my order's coming soon"
+    a "I love lychee..."
+    a "and rose..."
+    a "but..."
+    show cat panicked at center
+    a "What if I don't like them together in a drink?"
+    a "are you sure I'll like this?"
+    menu:
+        "Yes, of course!":
+            show cat happy at center
+            a "Good point!! I'm sure you have great taste"
+        "I dunno, it's your taste.":
+            show cat neutral at center
+            a "I guess, yeah."
+            a "I just get really nervous when trying new stuff at new places"
+        "Nah you're too basic for this":
+            show cat angry at center
+            a "I'M the basic one?"
+            a "YOUR AS INTERESTING AS A DIGESTED RAISIN BAKING IN THE SUN"
+            a "AND EVEN THAT IS TOO INTERESTING FOR YOU"
+            a "I can't believe I humored you this whole time...and you know what?"
+            a "I don't want boba anymore."
+            scene gameover
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a coward?":
+                    return
+    show cat happy at center
+    a "IT. IS. HERE"
+    show cat rs at center
+    a "..."
+    show cat thinking at center
+    a "This might just be my new favorite boba..."
+    a "It's not too sweet, has such good notes and flavors...and the pearls cut right through to provide extra sweetness"
+    a "it's got the sugar covered..."
+    show cat sad at center
+    a "but it's not crunchy at all..."
+    a "It was peak, but not peak enough for my cravings."
     scene gameover
     menu:
         "Retry?":
