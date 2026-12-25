@@ -95,7 +95,7 @@ label sushi_scene:
             a "I think...I am..."
             show cat allergic1 at center
             a "alergic to fish..."
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
@@ -142,7 +142,7 @@ label sushi_scene:
             a "I think...I am..."
             show cat allergic1 at center
             a "alergic to fish..."
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
@@ -179,26 +179,35 @@ label boba_scene:
     return
 
 label taiyaki_scene:
-    scene taiyaki shop
+    scene taiyaki shop:
+        size (1920, 1080)
     show cat happy at center
     a "here we are!!"
     a "everything honestly looks too good to eat..."
     show cat panicked at center
     a "Is this fish too good for me?"
     menu:
-        "C'mon you're literally hungry"
-        show cat happy at center
-        a "good point...TIME TO ORDER!!"
-        "Obviously, you're a subpar creature that bows down to fish (even baked ones)"
-        show cat angry at center
-        a "I'M the subpar creature?"
-        a "at least I'm not bald every place but the top of my head"
-        scene gameover1
+        "C'mon you're literally hungry":
+            show cat happy at center
+            a "good point...TIME TO ORDER!!"
+            menu:
+                "Taiyaki + Chocolate Filling":
+                    jump chocolate_scene
+                "Taiyaki + Custard Filling":
+                    jump custard_scene
+                "Taiyaki + Red Bean Filling":
+                    jump red_bean_scene
+            "Obviously, you're a subpar creature that bows down to fish (even baked ones)":
+            show cat angry at center
+            a "I'M the subpar creature?"
+            a "at least I'm not bald every place but the top of my head"
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
                 "Quit like a bald little human?":
                     return
+    
 
     return
 
@@ -239,7 +248,7 @@ label brown_sugar:
     show cat sad at center
     a "but it's not crunchy at all..."
     a "I suppose this will do for now..."
-    scene gameover
+    scene gameover1
     menu:
         "Retry?":
             jump start
@@ -286,7 +295,7 @@ label taro:
     show cat sad at center
     a "but it's not crunchy at all..."
     a "my cravings say mediocre at best"
-    scene gameover
+    scene gameover1
     menu:
         "Retry?":
             jump start
@@ -336,13 +345,100 @@ label rose_lychee:
     show cat sad at center
     a "but it's not crunchy at all..."
     a "It was peak, but not peak enough for my cravings."
-            scene gameover
-    scene gameover
+    scene gameover1
     menu:
         "Retry?":
             jump start
         "Quit":
             return
+            
+label chocolate_scene:
+    scene taiyaki shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "I am holding greatness in my hands, aren't I?"
+    menu:
+        "Yes":
+            a "I literally can feel its awesomeness radiating..."
+        "No":
+            show cat sad at center
+            a "I guess bro...I 'spose I'll just eat it and get it over with...nahhh I won't let YOU spoil my mood (I'm still excited)"
+    show cat happy at center
+    a "AHHH I'M TRYING IT NOWWWWW"
+    a "..."
+    show cat yippe at center
+    a "..."
+    a "this is genuine joy in a single bite..."
+    a "this is EVERYTHING my cravings ever wanted"
+    a "crunchy..."
+    a "crispy..."
+    a "sweet...and delicious"
+    a "thank you, for this experience"
+    scene gameover
+    menu:
+        "Retry for another ending?":
+            jump start
+        "Main Menu":
+            return
 
+label custard_scene:
+    scene taiyaki shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "This is the most gorgeous-est taiyaki ever, right?"
+    menu:
+        "Absolutely":
+            a "I literally can feel its awesomeness radiating..."
+        "Bruh it's a fried fish waffle its not that deep. Also goureous-est isn't a word.":
+            show cat sad at center
+            a "I guess bro...but I'm not letting YOU spoil my mood. I'm still excited to try this and I know deep in my heart gorgeousest IS a word (it's just not been accepted by you mortals yet)"
+    show cat happy at center
+    a "SO...HERE IT GOESSSS"
+    a "..."
+    show cat yippe at center
+    a "..."
+    a "this is pure joy in a single bite..."
+    a "this is EVERYTHING my cravings ever needed today"
+    a "crunchy..."
+    a "crispy..."
+    a "sweet...and delicious"
+    a "thank you, for this gorgeousestestestestset experience"
+    scene gameover
+    menu:
+        "Retry for another ending?":
+            jump start
+        "Main Menu":
+            return
+
+label red_bean_scene:
+    scene taiyaki shop:
+        size (1920, 1080)
+    show cat happy at center
+    a "This is pure bliss in a bite, right? This moment was meant to be!"
+    menu:
+        "Yes":
+            a "My heart is pounding as I await this delicacy"
+        "It's not that deep, also it's more than one bite, little buddy":
+            show cat sad at center
+            a "I guess bro...I'm not THAT little btw I'm big enough to leave tooth marks in your flimsy human skin. Also yes it IS that deep -- this is an incredible taiyaki and I'm not letting you spoil it >:))"
+    show cat happy at center
+    a "TIME FOR AN EXPERIENCE OF A LIFETIME"
+    a "..."
+    show cat yippe at center
+    a "..."
+    a "this is every universe converging into a moment that is a singularity of its kind"
+    a "nothing else beats this -- it is the pinaccle of its kind"
+    a "crunchy..."
+    a "crispy..."
+    a "sweet...and delicious...and wholesome"
+    a "thank you, for this experience"
+    a "you picked the perfect choice"
+    a "after all, anko means red bean."
+    scene gameover
+    menu:
+        "Retry for another ending?":
+            jump start
+        "Main Menu":
+            return
 
     return
