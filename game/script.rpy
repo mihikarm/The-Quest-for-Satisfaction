@@ -4,6 +4,7 @@ label start:
     scene bg1 
     show cat sad at center
     a "I'm sooooo hungry..."
+    show cat ow at center
     a "I've been wandering around Osaka for hours, and my paws are sore..."
     show cat neutral at center
     a "I'm craving something nuanced -- crispy and sweet. Can you help me find it?"
@@ -16,7 +17,7 @@ label start:
         "No":
             show cat angry at center
             a "I could smell you were a killjoy..."
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
@@ -55,7 +56,7 @@ label sushi_scene:
     scene sushi shop
     show cat happy at center
     a "here we are!!"
-    a "oooo sushi!! it looks so aesthetic"
+    a "it looks so aesthetic"
     show cat panicked at center
     a "wait...AM I ALLERGIC TO FISH?!"
     menu:
@@ -63,9 +64,11 @@ label sushi_scene:
             show cat sad at center
             a "I'm starving..."
             a "I'm surrounded by food I can never eat..."
-            show cat angry at center
+            show cat cry at center
             a "I knew you were fishy from the beginning..."
-            scene gameover
+            a "stinky little fish..."
+            a "go swim in my ocean of tears!"
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
@@ -78,17 +81,20 @@ label sushi_scene:
     a "Now...I have no idea what to order!"
     menu:
         "Sashimi":
-            a "ooo it looks so simple yet elegant!"
             show cat sashimi at center
+            a "ooo it looks so simple yet elegant! I can feel its awesomeness radiating as I hold it"
+            a "here it goes -- time to try it!!"
             a "..."
+            show cat happy at center
+            a "it's chewy, not crunchy. there's also zero sugar in this..."
             show cat sad at center
-            a "but...it's chewy, not crunchy. there's also zero sugar in this..."
             a "it's good, but not what I was looking for..."
             show cat panicked at center
             a "wait...is it kinda hot in here?"
             a "I feel really itchy..."
+            a "I think...I am..."
             show cat allergic1 at center
-            a "I think...I was...alergic to fish..."
+            a "alergic to fish..."
             scene gameover
             menu:
                 "Retry?":
@@ -98,17 +104,20 @@ label sushi_scene:
             
             
         "Nigiri":
-            a "look at the contrast with the white rice and fish -- it's gorgeous!"
             show cat nigiri at center
+            a "wow -- it's my little bundle of sushi joy (conveniently near my mouth...waiting)"
             a "..."
+            show cat happy at center
+            a "it's delicious..."
             show cat sad at center
-            a "it's delicious but...it's chewy and crumbles in my mouth -- def not crunchy. It's not sweet at all..."
+            a "but...it's chewy and crumbles in my mouth -- def not crunchy. It's not sweet at all..."
             a "it's good, but not what I was looking for..."
             show cat panicked at center
             a "wait...is it kinda hot in here?"
             a "I feel really itchy..."
+            a "I think...I am..."
             show cat allergic1 at center
-            a "I think...I was...alergic to fish..."
+            a "alergic to fish..."
             scene gameover
             menu:
                 "Retry?":
@@ -116,17 +125,23 @@ label sushi_scene:
                 "Quit like a coward?":
                     return
         "Maki":
-            a "look at the contrast with the white rice and fish -- it's gorgeous!"
             show cat maki at center
+            a "A ROLL A ROLL A ROLL. so convienient to hold!!"
+            a "time to eat it (in one big bite)"
+            a "..."
+            show cat happy at center
             a "..."
             show cat sad at center
-            a "it's sooo yummy but doesn't satisfy my cravings at all. seaweed, rice, and fish are not sweet together."
+            a "mmm...it's sooo yummy..."
+            show cat sad at center
+            a "but doesn't satisfy my cravings at all. seaweed, rice, and fish are not sweet together."
             a "it's good, but not craving-satisfying"
             show cat panicked at center
             a "wait...is it kinda hot in here?"
             a "I feel really itchy..."
+            a "I think...I am..."
             show cat allergic1 at center
-            a "I think...I was...alergic to fish..."
+            a "alergic to fish..."
             scene gameover
             menu:
                 "Retry?":
@@ -167,6 +182,24 @@ label taiyaki_scene:
     scene taiyaki shop
     show cat happy at center
     a "here we are!!"
+    a "everything honestly looks too good to eat..."
+    show cat panicked at center
+    a "Is this fish too good for me?"
+    menu:
+        "C'mon you're literally hungry"
+        show cat happy at center
+        a "good point...TIME TO ORDER!!"
+        "Obviously, you're a subpar creature that bows down to fish (even baked ones)"
+        show cat angry at center
+        a "I'M the subpar creature?"
+        a "at least I'm not bald every place but the top of my head"
+        scene gameover1
+            menu:
+                "Retry?":
+                    jump start
+                "Quit like a bald little human?":
+                    return
+
     return
 
 label brown_sugar:
@@ -190,11 +223,11 @@ label brown_sugar:
             show cat angry at center
             a "GEE THANKS"
             a "You know what? I'm not EVEN GONNA TRY IT."
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
-                "Quit like a coward?":
+                "Quit like a meanie?":
                     return
     show cat happy at center
     a "YAY ITS HERE"
@@ -237,7 +270,7 @@ label taro:
             a "$%&*#@!"
             a "I REFUSE TO TRY IT."
             a "I knew you were ridden with fleas"
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
@@ -282,15 +315,15 @@ label rose_lychee:
         "Nah you're too basic for this":
             show cat angry at center
             a "I'M the basic one?"
-            a "YOUR AS INTERESTING AS A DIGESTED RAISIN BAKING IN THE SUN"
+            a "YOUR ABOUT AS INTERESTING AS A DIGESTED RAISIN BAKING IN THE SUN"
             a "AND EVEN THAT IS TOO INTERESTING FOR YOU"
             a "I can't believe I humored you this whole time...and you know what?"
             a "I don't want boba anymore."
-            scene gameover
+            scene gameover1
             menu:
                 "Retry?":
                     jump start
-                "Quit like a coward?":
+                "Quit like a vomited raisin?":
                     return
     show cat happy at center
     a "IT. IS. HERE"
@@ -303,6 +336,7 @@ label rose_lychee:
     show cat sad at center
     a "but it's not crunchy at all..."
     a "It was peak, but not peak enough for my cravings."
+            scene gameover
     scene gameover
     menu:
         "Retry?":
