@@ -197,7 +197,7 @@ label taiyaki_scene:
                     jump custard_scene
                 "Taiyaki + Red Bean Filling":
                     jump red_bean_scene
-            "Obviously, you're a subpar creature that bows down to fish (even baked ones)":
+        "Obviously, you're a subpar creature that bows down to fish (even baked ones)":
             show cat angry at center
             a "I'M the subpar creature?"
             a "at least I'm not bald every place but the top of my head"
@@ -355,7 +355,7 @@ label rose_lychee:
 label chocolate_scene:
     scene taiyaki shop:
         size (1920, 1080)
-    show cat happy at center
+    show cat tc at center
     a "I am holding greatness in my hands, aren't I?"
     menu:
         "Yes":
@@ -363,7 +363,7 @@ label chocolate_scene:
         "No":
             show cat sad at center
             a "I guess bro...I 'spose I'll just eat it and get it over with...nahhh I won't let YOU spoil my mood (I'm still excited)"
-    show cat happy at center
+    show cat tc at center
     a "AHHH I'M TRYING IT NOWWWWW"
     a "..."
     show cat yippe at center
@@ -384,7 +384,7 @@ label chocolate_scene:
 label custard_scene:
     scene taiyaki shop:
         size (1920, 1080)
-    show cat happy at center
+    show cat tcu at center
     a "This is the most gorgeous-est taiyaki ever, right?"
     menu:
         "Absolutely":
@@ -392,7 +392,7 @@ label custard_scene:
         "Bruh it's a fried fish waffle its not that deep. Also goureous-est isn't a word.":
             show cat sad at center
             a "I guess bro...but I'm not letting YOU spoil my mood. I'm still excited to try this and I know deep in my heart gorgeousest IS a word (it's just not been accepted by you mortals yet)"
-    show cat happy at center
+    show cat tcu at center
     a "SO...HERE IT GOESSSS"
     a "..."
     show cat yippe at center
@@ -413,7 +413,7 @@ label custard_scene:
 label red_bean_scene:
     scene taiyaki shop:
         size (1920, 1080)
-    show cat happy at center
+    show cat tb at center
     a "This is pure bliss in a bite, right? This moment was meant to be!"
     menu:
         "Yes":
@@ -421,7 +421,7 @@ label red_bean_scene:
         "It's not that deep, also it's more than one bite, little buddy":
             show cat sad at center
             a "I guess bro...I'm not THAT little btw I'm big enough to leave tooth marks in your flimsy human skin. Also yes it IS that deep -- this is an incredible taiyaki and I'm not letting you spoil it >:))"
-    show cat happy at center
+    show cat tb at center
     a "TIME FOR AN EXPERIENCE OF A LIFETIME"
     a "..."
     show cat yippe at center
