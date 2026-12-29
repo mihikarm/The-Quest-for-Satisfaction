@@ -1,6 +1,7 @@
 ﻿define a = Character("Anko")
 
 label start:
+    play music ["audio/audio1.mp3", "audio/audio2.mp3"] if_changed
     scene bg1 
     show cat sad at center
     a "I'm sooooo hungry..."
