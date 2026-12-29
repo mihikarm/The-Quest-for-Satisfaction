@@ -23,7 +23,8 @@ The way RenPy games work is that you use your mouse or space bar to click next i
 which is essentially a choice. You pick a choice and then click space until you hit another menu and make another choice.
 These choices add up to a happy or unhappy ending in this game. The goal is to get the colorful happy ending rather than
 the black and red one. Each choice changes the story in some way and there are multiple ways to get the same two endings. It is easier to get the black and red "bad" ending rather than the colorful happy one.
-If you are playing a second (or third...or more!) time, then you would have to click the following "skip" at the bottom
+If you are playing a second (or third...or more!) time, then you would have to click the following "skip" at the bottom (at the bottom you can also save your games position with "save" and adjust audio/text speed preferences with "prefs").
+<img width="760" height="395" alt="Screenshot 2026-12-29 142617" src="https://github.com/user-attachments/assets/23f01c7f-f483-470c-ac91-6c91bfd9b8cd" />
 
 **AI Declaration and Credits**
 AI (Artificial Intelligence) was not used in any generative means for this game. It was used merely as a tool to debug code.
